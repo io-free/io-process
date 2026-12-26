@@ -2,7 +2,7 @@
 
 I/O-free process requests for Rust
 
-The process request of [io-free](https://github.com/pimalaya/io-free) coroutines: a program run to its end by the host. A protocol written on it spawns nothing of its own and stays `no_std` and runtime-agnostic; a host performs it (io-process-std for std), or a layer answers it as a coroutine (canned outputs in a test).
+The process request of [io-free](https://github.com/io-free/io-free) coroutines: a program run to its end by the host. A protocol written on it spawns nothing of its own and stays `no_std` and runtime-agnostic; a host performs it (io-process-std for std), or a layer answers it as a coroutine (canned outputs in a test).
 
 ```rust
 use io_free::{app, io::Io, run::Run, vocab::Yields};
